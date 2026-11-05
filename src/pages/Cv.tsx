@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 import { education, experience, languages } from '../data/experience'
 import { profile } from '../data/profile'
+import { projects } from '../data/projects'
 import { skills } from '../data/skills'
 import type { SkillCategory } from '../types'
 import { withBase } from '../utils/base'
@@ -107,6 +108,23 @@ export default function Cv() {
                 </div>
                 <p className="mt-1 text-sm text-slate-700">{pickLocalized(entry.description, lang)}</p>
                 <p className="mt-1 text-xs text-slate-500">{entry.tech.join(', ')}</p>
+                {entry.projects && entry.projects.some((project) => project.slug) && (
+                  <ul className="mt-2 flex flex-col gap-1 pl-4 text-sm text-slate-700">
+                    {entry.projects
+                      .filter((project) => project.slug)
+                      .map((entryProject) => {
+                        const project = projects.find((p) => p.slug === entryProject.slug)
+                        const achievement = project?.achievements[0]
+                        if (!achievement) return null
+                        return (
+                          <li key={entryProject.slug} className="list-disc">
+                            <span className="font-semibold text-slate-900">{entryProject.name}:</span>{' '}
+                            {pickLocalized(achievement, lang)}
+                          </li>
+                        )
+                      })}
+                  </ul>
+                )}
               </div>
             ))}
           </div>

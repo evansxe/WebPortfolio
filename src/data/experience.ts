@@ -7,12 +7,12 @@ export const experience: ExperienceEntry[] = [
     color: '#6366F1',
     logoUrl: '/images/devan-forge-logo.webp',
     position: {
-      en: 'Full Stack Developer',
-      es: 'Desarrollador Full Stack',
+      en: 'Mobile App Developer',
+      es: 'Desarrollador de Aplicaciones Móviles',
     },
     description: {
-      en: 'Independently design, build, and ship native Android and iOS apps end to end — from concept and architecture through to release on the App Store and Play Store. A sustained side practice alongside full-time roles, now continuing as my primary focus.',
-      es: 'Diseño, desarrollo y publico de forma independiente aplicaciones nativas de Android e iOS de principio a fin, desde la concepción y la arquitectura hasta el lanzamiento en App Store y Play Store. Actividad constante en paralelo a mis puestos a tiempo completo, que ahora continúa como mi ocupación principal.',
+      en: 'Independently design, build, and ship native and Kotlin Multiplatform Android and iOS apps end to end — architecture, UI, and the Django REST Framework backends they run on — through to release on the App Store and Play Store. A sustained side practice alongside full-time roles, now continuing as my primary focus.',
+      es: 'Diseño, desarrollo y publico de forma independiente aplicaciones Android e iOS nativas y en Kotlin Multiplatform de principio a fin — arquitectura, UI y los backends en Django REST Framework sobre los que corren — hasta su lanzamiento en App Store y Play Store. Actividad constante en paralelo a mis puestos a tiempo completo, que ahora continúa como mi ocupación principal.',
     },
     tech: ['Kotlin', 'Java', 'Swift', 'Kotlin Multiplatform', 'Jetpack Compose', 'Python', 'Django'],
     projects: [

@@ -7,8 +7,8 @@ export const experience: ExperienceEntry[] = [
     color: '#6366F1',
     logoUrl: '/images/devan-forge-logo.webp',
     position: {
-      en: 'Mobile App Developer',
-      es: 'Desarrollador de Aplicaciones Móviles',
+      en: 'Full Stack Developer',
+      es: 'Desarrollador Full Stack',
     },
     description: {
       en: 'Independently design, build, and ship native and Kotlin Multiplatform Android and iOS apps end to end — architecture, UI, and the Django REST Framework backends they run on — through to release on the App Store and Play Store. A sustained side practice alongside full-time roles, now continuing as my primary focus.',

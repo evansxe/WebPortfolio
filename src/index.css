@@ -73,6 +73,11 @@ h6 {
   @apply mx-auto w-full max-w-5xl px-6 py-10 scroll-mt-20 sm:py-16;
 }
 
+@page {
+  size: A4;
+  margin: 10mm 20mm;
+}
+
 @media print {
   nav,
   .no-print,

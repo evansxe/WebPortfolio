@@ -12,6 +12,8 @@ import { pickLocalized } from '../utils/localized'
 const LINKEDIN_URL = 'https://www.linkedin.com/in/ivan-mart%C3%ADnez-company-03a4b7113/'
 const GITHUB_URL = 'https://github.com/evansxe'
 const SITE_URL = 'https://portfolio.devanforge.com/'
+// Football Coach App's Google Play total — the single most-cited figure across the site's project copy.
+const TOP_APP_USERS = '180K+'
 
 const SKILL_CATEGORIES: { key: SkillCategory; labelKey: string }[] = [
   { key: 'languages', labelKey: 'skills.languages' },
@@ -22,9 +24,23 @@ const SKILL_CATEGORIES: { key: SkillCategory; labelKey: string }[] = [
   { key: 'methodologies', labelKey: 'skills.methodologies' },
 ]
 
+function SectionHeading({ children }: { children: React.ReactNode }) {
+  return (
+    <h2 className="font-serif text-base font-normal italic text-slate-900 print:text-[13px]">
+      <span className="not-italic text-accent">—</span> {children}
+    </h2>
+  )
+}
+
 export default function Cv() {
   const { t, i18n } = useTranslation()
   const lang = i18n.language
+
+  const dualPlatformAppCount = projects.filter(
+    (project) =>
+      project.storeLinks.some((link) => link.store === 'ios') &&
+      project.storeLinks.some((link) => link.store === 'android'),
+  ).length
 
   useEffect(() => {
     const timer = setTimeout(() => window.print(), 400)
@@ -46,50 +62,84 @@ export default function Cv() {
         </button>
       </div>
 
-      <main className="mx-auto max-w-3xl px-8 py-10 print:px-0 print:py-0 print:text-[13px] print:leading-snug">
-        <header className="flex items-start gap-6 border-b border-slate-200 pb-6 print:pb-4">
-          <img
-            src={withBase(profile.photoUrl)}
-            alt=""
-            className="h-24 w-24 shrink-0 rounded-full object-cover print:h-16 print:w-16"
-          />
-          <div>
-            <h1 className="text-3xl font-bold tracking-tight print:text-2xl">
-              {profile.firstName} {profile.lastName}
-            </h1>
-            <p className="mt-1 text-lg text-slate-600 print:text-base">{pickLocalized(profile.title, lang)}</p>
-            <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-slate-600 print:mt-2 print:text-[13px]">
-              <span>{pickLocalized(profile.location, lang)}</span>
-              <a href={`mailto:${profile.email}`} className="text-accent">
-                {profile.email}
-              </a>
-              <a href={LINKEDIN_URL} className="text-accent">
-                LinkedIn
-              </a>
-              <a href={GITHUB_URL} className="text-accent">
-                GitHub
-              </a>
+      <main className="mx-auto max-w-3xl px-8 py-10 print:px-0 print:py-0">
+        <header className="text-center">
+          <div className="flex items-center justify-center gap-4 print:gap-[14px]">
+            <img
+              src={withBase(profile.photoUrl)}
+              alt=""
+              className="h-16 w-16 shrink-0 rounded-full border-2 border-accent object-cover print:h-[54px] print:w-[54px]"
+            />
+            <div className="text-left">
+              <h1 className="font-serif text-3xl font-normal tracking-wide text-slate-900 print:text-[27px]">
+                {profile.firstName} {profile.lastName}
+              </h1>
+              <p className="mt-1 text-xs font-semibold uppercase tracking-[0.22em] text-accent print:mt-[4px] print:text-[11px]">
+                {pickLocalized(profile.title, lang)}
+              </p>
             </div>
+          </div>
+
+          <p className="mt-3 font-serif text-sm italic text-slate-600 print:mt-[5px] print:text-[11px]">
+            “{pickLocalized(profile.quote, lang)}”
+          </p>
+
+          <div className="mt-2 print:mt-[2px]">
+            <div className="h-[3px] bg-slate-900" />
+            <div className="mt-[2px] h-px bg-slate-900" />
+          </div>
+
+          <div className="mt-2 flex flex-wrap justify-center gap-x-0 text-xs text-slate-600 print:mt-[6px] print:text-[10.5px]">
+            <span>{pickLocalized(profile.location, lang)}</span>
+            <span className="mx-2 text-accent print:mx-[7px]">·</span>
+            <a href={`mailto:${profile.email}`} className="text-slate-600 hover:text-accent">
+              {profile.email}
+            </a>
+            <span className="mx-2 text-accent print:mx-[7px]">·</span>
+            <a href={LINKEDIN_URL} className="text-slate-600 hover:text-accent">
+              linkedin.com/in/ivan-martinez-company
+            </a>
+            <span className="mx-2 text-accent print:mx-[7px]">·</span>
+            <a href={GITHUB_URL} className="text-slate-600 hover:text-accent">
+              github.com/evansxe
+            </a>
           </div>
         </header>
 
-        <section className="mt-6 print:mt-4">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('cv.summary')}</h2>
-          <p className="mt-2 text-sm leading-relaxed text-slate-700 print:mt-1 print:text-[13px] print:leading-snug">
+        <div className="mt-4 text-center text-[11px] uppercase tracking-wide text-slate-600 print:mt-[6px] print:text-[9.5px]">
+          <span className="mr-1 font-serif text-base font-bold not-italic text-accent print:text-[13px]">
+            {profile.yearsExperience}+
+          </span>{' '}
+          {t('cv.statYears')}{' '}
+          <span className="mx-3 normal-case text-slate-300 print:mx-[11px]">|</span>{' '}
+          <span className="mr-1 font-serif text-base font-bold not-italic text-accent print:text-[13px]">
+            {TOP_APP_USERS}
+          </span>{' '}
+          {t('cv.statUsers')}{' '}
+          <span className="mx-3 normal-case text-slate-300 print:mx-[11px]">|</span>{' '}
+          <span className="mr-1 font-serif text-base font-bold not-italic text-accent print:text-[13px]">
+            {dualPlatformAppCount}
+          </span>{' '}
+          {t('cv.statPlatforms')}
+        </div>
+
+        <section className="mt-6 print:mt-2">
+          <SectionHeading>{t('cv.summary')}</SectionHeading>
+          <p className="mt-2 text-justify text-sm leading-snug text-slate-800 print:mt-0 print:text-[10.5px] print:leading-[1.42]">
             {pickLocalized(profile.extendedBio, lang)}
           </p>
         </section>
 
-        <section className="mt-8 break-inside-avoid print:mt-5">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('skills.heading')}</h2>
-          <div className="mt-2 flex flex-col gap-2 print:mt-1 print:gap-1">
+        <section className="mt-6 break-inside-avoid print:mt-2">
+          <SectionHeading>{t('skills.heading')}</SectionHeading>
+          <div className="mt-2 flex flex-col gap-1 print:mt-0">
             {SKILL_CATEGORIES.map(({ key, labelKey }) => {
               const items = skills.filter((skill) => skill.category === key)
               if (items.length === 0) return null
 
               return (
-                <p key={key} className="text-sm text-slate-700 print:text-[13px]">
-                  <span className="font-semibold text-slate-900">{t(labelKey)}: </span>
+                <p key={key} className="text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.65]">
+                  <span className="font-serif italic text-slate-900">{t(labelKey)}</span> —{' '}
                   {items.map((skill) => skill.name).join(', ')}
                 </p>
               )
@@ -97,23 +147,29 @@ export default function Cv() {
           </div>
         </section>
 
-        <section className="mt-8 print:mt-5">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('experience.heading')}</h2>
-          <div className="mt-3 flex flex-col gap-5 print:mt-2 print:gap-3">
+        <section className="mt-6 print:mt-2">
+          <SectionHeading>{t('experience.heading')}</SectionHeading>
+          <div className="mt-2 flex flex-col gap-3 print:mt-0 print:gap-[6px]">
             {experience.map((entry) => (
-              <div key={entry.company} className="break-inside-avoid">
+              <div
+                key={entry.company}
+                className="break-inside-avoid border-l-2 border-indigo-50 pl-3 print:pl-[10px]"
+              >
                 <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-                  <h3 className="text-sm font-semibold text-slate-900">
-                    {pickLocalized(entry.position, lang)} · {entry.company}
+                  <h3 className="text-sm font-bold text-slate-900 print:text-[11.5px]">
+                    {pickLocalized(entry.position, lang)}{' '}
+                    <span className="font-normal text-slate-500">— {entry.company}</span>
                   </h3>
-                  <span className="text-xs font-medium text-slate-500">{entry.period}</span>
+                  <span className="text-[10px] font-medium uppercase tracking-wide text-slate-500 print:text-[9px]">
+                    {entry.period}
+                  </span>
                 </div>
-                <p className="mt-1 text-sm text-slate-700 print:text-[13px] print:leading-snug">
+                <p className="mt-0.5 text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.45]">
                   {pickLocalized(entry.description, lang)}
                 </p>
-                <p className="mt-1 text-xs text-slate-500">{entry.tech.join(', ')}</p>
+                <p className="mt-0.5 text-xs italic text-accent print:text-[9px]">{entry.tech.join(' · ')}</p>
                 {entry.projects && entry.projects.some((project) => project.slug) && (
-                  <ul className="mt-2 flex flex-col gap-1 pl-4 text-sm text-slate-700 print:mt-1 print:gap-0.5 print:text-[13px] print:leading-snug">
+                  <ul className="mt-1 flex flex-col gap-0.5 pl-4 text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.45]">
                     {entry.projects
                       .filter((project) => project.slug)
                       .map((entryProject) => {
@@ -134,28 +190,27 @@ export default function Cv() {
           </div>
         </section>
 
-        <section className="mt-8 break-inside-avoid print:mt-5">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('experience.education')}</h2>
-          <div className="mt-3 flex flex-col gap-2 print:mt-2 print:gap-1">
+        <section className="mt-6 break-inside-avoid print:mt-2">
+          <SectionHeading>{t('cv.educationAndLanguages')}</SectionHeading>
+          <div className="mt-2 flex flex-col gap-1 print:mt-0">
             {education.map((entry) => (
-              <div key={entry.institution} className="flex flex-wrap items-baseline justify-between gap-x-3">
-                <p className="text-sm text-slate-900 print:text-[13px]">
-                  <span className="font-semibold">{pickLocalized(entry.degree, lang)}</span> · {entry.institution}
+              <div
+                key={entry.institution}
+                className="flex flex-wrap items-baseline justify-between gap-x-3 text-sm print:text-[10.5px]"
+              >
+                <p className="text-slate-900">
+                  <span className="font-bold">{pickLocalized(entry.degree, lang)}</span> — {entry.institution}
                 </p>
-                <span className="text-xs font-medium text-slate-500">{entry.period}</span>
+                <span className="text-xs font-medium text-slate-500 print:text-[9px]">{entry.period}</span>
               </div>
             ))}
+            <p className="mt-1 text-sm text-slate-800 print:text-[10.5px]">
+              {languages.map((entry) => `${pickLocalized(entry.name, lang)} (${pickLocalized(entry.level, lang)})`).join(' · ')}
+            </p>
           </div>
         </section>
 
-        <section className="mt-8 break-inside-avoid print:mt-5">
-          <h2 className="text-xs font-semibold uppercase tracking-wide text-slate-500">{t('experience.languages')}</h2>
-          <p className="mt-2 text-sm text-slate-700 print:mt-1 print:text-[13px]">
-            {languages.map((entry) => `${pickLocalized(entry.name, lang)} (${pickLocalized(entry.level, lang)})`).join(' · ')}
-          </p>
-        </section>
-
-        <footer className="mt-10 border-t border-slate-200 pt-4 text-center text-xs text-slate-400 print:mt-5 print:pt-3">
+        <footer className="mt-6 border-t border-slate-300 pt-2 text-center text-[10px] uppercase tracking-widest text-slate-400 print:mt-[7px] print:pt-[5px] print:text-[9px]">
           {t('cv.fullPortfolio')} {SITE_URL}
         </footer>
       </main>

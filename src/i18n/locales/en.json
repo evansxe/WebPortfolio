@@ -48,10 +48,14 @@
     "builtWith": "Built with React, TypeScript, Vite, and Tailwind CSS."
   },
   "cv": {
-    "summary": "Professional Summary",
+    "summary": "Profile",
     "print": "Print / Save as PDF",
     "backToPortfolio": "← Back to portfolio",
-    "fullPortfolio": "Full portfolio, projects, and more at"
+    "fullPortfolio": "Full portfolio, projects, and more at",
+    "statYears": "Years Shipping Apps",
+    "statUsers": "Users on One App",
+    "statPlatforms": "Apps Live on iOS & Android",
+    "educationAndLanguages": "Education & Languages"
   },
   "notFound": {
     "heading": "Page not found",

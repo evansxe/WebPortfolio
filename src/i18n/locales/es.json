@@ -1,6 +1,6 @@
 {
   "nav": {
-    "about": "Sobre mi",
+    "about": "Sobre mí",
     "projects": "Proyectos",
     "skills": "Habilidades",
     "experience": "Experiencia",
@@ -8,16 +8,16 @@
     "backHome": "Volver al inicio"
   },
   "about": {
-    "heading": "Sobre mi",
-    "focusArea": "Area de enfoque",
-    "yearsExperience": "Anos de experiencia",
+    "heading": "Sobre mí",
+    "focusArea": "Área de enfoque",
+    "yearsExperience": "Años de experiencia",
     "problemsIEnjoy": "Problemas que disfruto resolver"
   },
   "projects": {
     "heading": "Proyectos personales",
     "viewDetails": "Ver detalles",
     "achievements": "Logros",
-    "techUsed": "Tecnologias usadas",
+    "techUsed": "Tecnologías usadas",
     "availableOn": "Disponible en",
     "screenshots": "Capturas de pantalla",
     "backToProjects": "Volver a proyectos"
@@ -28,13 +28,13 @@
     "mobile": "Mobile",
     "web": "Web y Backend",
     "cloud": "Cloud y DevOps",
-    "ai": "IA y Automatizacion",
-    "methodologies": "Metodologias"
+    "ai": "IA y Automatización",
+    "methodologies": "Metodologías"
   },
   "experience": {
     "heading": "Experiencia",
     "projects": "Proyectos",
-    "education": "Educacion",
+    "education": "Educación",
     "languages": "Idiomas"
   },
   "contact": {
@@ -51,15 +51,15 @@
     "summary": "Perfil",
     "print": "Imprimir / Guardar como PDF",
     "backToPortfolio": "← Volver al portfolio",
-    "fullPortfolio": "Portfolio completo, proyectos y mas en",
-    "statYears": "Años Lanzando Apps",
+    "fullPortfolio": "Portfolio completo, proyectos y más en",
+    "statYears": "Años Creando Apps",
     "statUsers": "Usuarios en Una App",
     "statPlatforms": "Apps en iOS y Android",
-    "educationAndLanguages": "Educacion e Idiomas"
+    "educationAndLanguages": "Educación e Idiomas"
   },
   "notFound": {
-    "heading": "Pagina no encontrada",
-    "body": "La pagina que buscas no existe.",
+    "heading": "Página no encontrada",
+    "body": "La página que buscas no existe.",
     "backHome": "Volver al inicio"
   },
   "theme": {

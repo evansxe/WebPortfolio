@@ -57,7 +57,7 @@ export const skills: SkillItem[] = [
     color: '#E76F00',
     description: {
       en: 'A general-purpose, object-oriented language and the traditional choice for native Android development.',
-      es: 'Un lenguaje de proposito general y orientado a objetos, la opcion tradicional para desarrollo nativo en Android.',
+      es: 'Un lenguaje de propósito general y orientado a objetos, la opción tradicional para desarrollo nativo en Android.',
     },
   },
   {
@@ -67,7 +67,7 @@ export const skills: SkillItem[] = [
     color: '#7F52FF',
     description: {
       en: "A modern, concise language that's now the standard for native Android development, fully interoperable with Java.",
-      es: 'Un lenguaje moderno y conciso que hoy es el estandar para desarrollo nativo en Android, totalmente interoperable con Java.',
+      es: 'Un lenguaje moderno y conciso que hoy es el estándar para desarrollo nativo en Android, totalmente interoperable con Java.',
     },
   },
   {
@@ -87,7 +87,7 @@ export const skills: SkillItem[] = [
     color: '#3178C6',
     description: {
       en: 'A statically typed superset of JavaScript that catches errors at compile time.',
-      es: 'Un superconjunto de JavaScript con tipado estatico que detecta errores en tiempo de compilacion.',
+      es: 'Un superconjunto de JavaScript con tipado estático que detecta errores en tiempo de compilación.',
     },
   },
   {
@@ -97,7 +97,7 @@ export const skills: SkillItem[] = [
     color: '#3776AB',
     description: {
       en: 'A readable, general-purpose language popular for scripting, automation, and backend development.',
-      es: 'Un lenguaje de proposito general y facil de leer, popular para scripts, automatizacion y desarrollo backend.',
+      es: 'Un lenguaje de propósito general y fácil de leer, popular para scripts, automatización y desarrollo backend.',
     },
   },
   {
@@ -107,7 +107,7 @@ export const skills: SkillItem[] = [
     color: '#E34F26',
     description: {
       en: 'The standard markup language for structuring content on the web.',
-      es: 'El lenguaje de marcado estandar para estructurar contenido en la web.',
+      es: 'El lenguaje de marcado estándar para estructurar contenido en la web.',
     },
   },
   {
@@ -117,7 +117,7 @@ export const skills: SkillItem[] = [
     color: '#1572B6',
     description: {
       en: 'The stylesheet language used to control layout, color, and typography on the web.',
-      es: 'El lenguaje de hojas de estilo usado para controlar el diseno, color y tipografia en la web.',
+      es: 'El lenguaje de hojas de estilo usado para controlar el diseño, color y tipografía en la web.',
     },
   },
   {
@@ -139,7 +139,7 @@ export const skills: SkillItem[] = [
     color: '#3DDC84',
     description: {
       en: "Google's mobile operating system and the most widely used platform for native mobile apps.",
-      es: 'El sistema operativo movil de Google y la plataforma mas usada para apps moviles nativas.',
+      es: 'El sistema operativo móvil de Google y la plataforma más usada para apps móviles nativas.',
     },
   },
   {
@@ -149,7 +149,7 @@ export const skills: SkillItem[] = [
     color: '#8E8E93',
     description: {
       en: "Apple's mobile operating system for native iPhone and iPad apps.",
-      es: 'El sistema operativo movil de Apple para apps nativas de iPhone y iPad.',
+      es: 'El sistema operativo móvil de Apple para apps nativas de iPhone y iPad.',
     },
   },
   {
@@ -159,7 +159,7 @@ export const skills: SkillItem[] = [
     color: '#7F52FF',
     description: {
       en: 'A Kotlin technology for sharing code between Android and iOS — business logic, and with Compose Multiplatform, a single shared UI.',
-      es: 'Una tecnologia de Kotlin para compartir codigo entre Android e iOS — logica de negocio y, mediante Compose Multiplatform, una unica UI compartida.',
+      es: 'Una tecnología de Kotlin para compartir código entre Android e iOS — lógica de negocio y, mediante Compose Multiplatform, una única UI compartida.',
     },
   },
   {
@@ -179,7 +179,7 @@ export const skills: SkillItem[] = [
     color: '#4FC3F7',
     description: {
       en: 'A Kotlin Multiplatform UI toolkit for sharing a single Compose-based interface across Android and iOS.',
-      es: 'Un toolkit de UI para Kotlin Multiplatform que permite compartir una unica interfaz basada en Compose entre Android e iOS.',
+      es: 'Un toolkit de UI para Kotlin Multiplatform que permite compartir una única interfaz basada en Compose entre Android e iOS.',
     },
   },
   {
@@ -189,7 +189,7 @@ export const skills: SkillItem[] = [
     color: '#757575',
     description: {
       en: "Google's latest design system, used to build custom UI, shape, and typography from scratch in DigiDex.",
-      es: 'El ultimo sistema de diseno de Google, usado para construir una UI, escala de formas y tipografia propias desde cero en DigiDex.',
+      es: 'El último sistema de diseño de Google, usado para construir una UI, escala de formas y tipografía propias desde cero en DigiDex.',
     },
   },
   {
@@ -199,7 +199,7 @@ export const skills: SkillItem[] = [
     color: '#34A853',
     description: {
       en: 'A dependency injection library for Android, built on top of Dagger.',
-      es: 'Una libreria de inyeccion de dependencias para Android, construida sobre Dagger.',
+      es: 'Una librería de inyección de dependencias para Android, construida sobre Dagger.',
     },
   },
   {
@@ -209,7 +209,7 @@ export const skills: SkillItem[] = [
     color: '#4A90D9',
     description: {
       en: "Android's persistence library, providing an abstraction layer over SQLite.",
-      es: 'La libreria de persistencia de Android, que ofrece una capa de abstraccion sobre SQLite.',
+      es: 'La librería de persistencia de Android, que ofrece una capa de abstracción sobre SQLite.',
     },
   },
   {
@@ -229,7 +229,7 @@ export const skills: SkillItem[] = [
     color: '#087CFA',
     description: {
       en: 'A Kotlin framework for asynchronous HTTP clients and servers, used as the network layer in Kotlin Multiplatform apps.',
-      es: 'Un framework de Kotlin para clientes y servidores HTTP asincronos, usado como capa de red en apps Kotlin Multiplatform.',
+      es: 'Un framework de Kotlin para clientes y servidores HTTP asíncronos, usado como capa de red en apps Kotlin Multiplatform.',
     },
   },
   {
@@ -239,7 +239,7 @@ export const skills: SkillItem[] = [
     color: '#7E57C2',
     description: {
       en: 'A lightweight dependency injection framework for Kotlin, with no code generation or reflection.',
-      es: 'Un framework ligero de inyeccion de dependencias para Kotlin, sin generacion de codigo ni reflexion.',
+      es: 'Un framework ligero de inyección de dependencias para Kotlin, sin generación de código ni reflexión.',
     },
   },
   {
@@ -249,7 +249,7 @@ export const skills: SkillItem[] = [
     color: '#F2545B',
     description: {
       en: 'A subscription-management SDK and dashboard over App Store/Google Play billing — implemented a freemium Pro tier with it: client-side paywalls and a 7-day trial, plus a webhook-driven backend that applies purchase/renewal/refund events to a per-user entitlement, handling out-of-order delivery and grace periods.',
-      es: 'Un SDK y panel de gestion de suscripciones sobre la facturacion de App Store/Google Play — lo use para implementar un nivel Pro freemium: paywalls en el cliente y una prueba gratuita de 7 dias, mas un backend dirigido por webhooks que aplica eventos de compra/renovacion/reembolso a una entitlement por usuario, gestionando entregas desordenadas y periodos de gracia.',
+      es: 'Un SDK y panel de gestión de suscripciones sobre la facturación de App Store/Google Play — lo usé para implementar un nivel Pro freemium: paywalls en el cliente y una prueba gratuita de 7 días, más un backend dirigido por webhooks que aplica eventos de compra/renovación/reembolso a un entitlement por usuario, gestionando entregas desordenadas y periodos de gracia.',
     },
   },
   {
@@ -259,7 +259,7 @@ export const skills: SkillItem[] = [
     color: '#7F52FF',
     description: {
       en: "Kotlin's tools for asynchronous programming and reactive streams, replacing callbacks with sequential, structured code.",
-      es: 'Las herramientas de Kotlin para programacion asincrona y flujos reactivos, sustituyendo callbacks por codigo secuencial y estructurado.',
+      es: 'Las herramientas de Kotlin para programación asíncrona y flujos reactivos, sustituyendo callbacks por código secuencial y estructurado.',
     },
   },
   {
@@ -269,7 +269,7 @@ export const skills: SkillItem[] = [
     color: '#B7178C',
     description: {
       en: 'A reactive programming library for composing asynchronous, event-based operations on Android.',
-      es: 'Una libreria de programacion reactiva para componer operaciones asincronas basadas en eventos en Android.',
+      es: 'Una librería de programación reactiva para componer operaciones asíncronas basadas en eventos en Android.',
     },
   },
   {
@@ -291,7 +291,7 @@ export const skills: SkillItem[] = [
     color: '#61DAFB',
     description: {
       en: 'A JavaScript library for building component-based user interfaces, used to build this portfolio site.',
-      es: 'Una libreria de JavaScript para construir interfaces de usuario basadas en componentes, usada para construir este portfolio.',
+      es: 'Una librería de JavaScript para construir interfaces de usuario basadas en componentes, usada para construir este portfolio.',
     },
   },
   {
@@ -301,7 +301,7 @@ export const skills: SkillItem[] = [
     color: '#646CFF',
     description: {
       en: 'A fast frontend build tool with instant hot-module reloading for modern web projects.',
-      es: 'Una herramienta de compilacion frontend rapida con recarga instantanea de modulos para proyectos web modernos.',
+      es: 'Una herramienta de compilación frontend rápida con recarga instantánea de módulos para proyectos web modernos.',
     },
   },
   {
@@ -311,7 +311,7 @@ export const skills: SkillItem[] = [
     color: '#06B6D4',
     description: {
       en: 'A utility-first CSS framework for building custom designs directly in markup.',
-      es: 'Un framework CSS utility-first para construir disenos personalizados directamente en el marcado.',
+      es: 'Un framework CSS utility-first para construir diseños personalizados directamente en el marcado.',
     },
   },
   {
@@ -321,7 +321,7 @@ export const skills: SkillItem[] = [
     color: '#DD0031',
     description: {
       en: 'A JavaScript framework for building dynamic, single-page web applications.',
-      es: 'Un framework de JavaScript para construir aplicaciones web dinamicas de una sola pagina.',
+      es: 'Un framework de JavaScript para construir aplicaciones web dinámicas de una sola página.',
     },
   },
   {
@@ -331,7 +331,7 @@ export const skills: SkillItem[] = [
     color: '#2E7D52',
     description: {
       en: 'A high-level Python web framework for building secure, database-backed backends quickly.',
-      es: 'Un framework web de Python de alto nivel para construir backends seguros y con base de datos rapidamente.',
+      es: 'Un framework web de Python de alto nivel para construir backends seguros y con base de datos rápidamente.',
     },
   },
   {
@@ -341,7 +341,7 @@ export const skills: SkillItem[] = [
     color: '#A30000',
     description: {
       en: "A toolkit built on Django for building authenticated REST APIs, powering TriboFit's and Football Coach App's backends.",
-      es: 'Un conjunto de herramientas sobre Django para construir APIs REST con autenticacion, usado en los backends de TriboFit y Football Coach App.',
+      es: 'Un conjunto de herramientas sobre Django para construir APIs REST con autenticación, usado en los backends de TriboFit y Football Coach App.',
     },
   },
   {
@@ -351,7 +351,7 @@ export const skills: SkillItem[] = [
     color: '#4479A1',
     description: {
       en: 'A widely used open-source relational database management system.',
-      es: 'Un sistema de gestion de bases de datos relacionales de codigo abierto muy utilizado.',
+      es: 'Un sistema de gestión de bases de datos relacionales de código abierto muy utilizado.',
     },
   },
   {
@@ -361,7 +361,7 @@ export const skills: SkillItem[] = [
     color: '#3B82C4',
     description: {
       en: 'A lightweight, embedded relational database engine commonly used for local storage.',
-      es: 'Un motor de base de datos relacional ligero e integrado, usado comunmente para almacenamiento local.',
+      es: 'Un motor de base de datos relacional ligero e integrado, usado comúnmente para almacenamiento local.',
     },
   },
 
@@ -373,7 +373,7 @@ export const skills: SkillItem[] = [
     color: '#FFCA28',
     description: {
       en: "Google's backend-as-a-service platform for auth, cloud storage, realtime data, and push notifications.",
-      es: 'La plataforma backend-as-a-service de Google para autenticacion, almacenamiento en la nube, datos en tiempo real y notificaciones push.',
+      es: 'La plataforma backend-as-a-service de Google para autenticación, almacenamiento en la nube, datos en tiempo real y notificaciones push.',
     },
   },
   {
@@ -393,7 +393,7 @@ export const skills: SkillItem[] = [
     color: '#FF6F00',
     description: {
       en: 'A Firebase tool for real-time crash reporting and diagnostics.',
-      es: 'Una herramienta de Firebase para reportes de crashes y diagnosticos en tiempo real.',
+      es: 'Una herramienta de Firebase para reportes de crashes y diagnósticos en tiempo real.',
     },
   },
   {
@@ -403,7 +403,7 @@ export const skills: SkillItem[] = [
     color: '#E8710A',
     description: {
       en: "Google's platform for tracking and analyzing website and app traffic.",
-      es: 'La plataforma de Google para rastrear y analizar el trafico de sitios web y apps.',
+      es: 'La plataforma de Google para rastrear y analizar el tráfico de sitios web y apps.',
     },
   },
   {
@@ -413,7 +413,7 @@ export const skills: SkillItem[] = [
     color: '#2088FF',
     description: {
       en: "GitHub's built-in CI/CD platform, used to build and deploy this portfolio automatically on every push.",
-      es: 'La plataforma de CI/CD integrada en GitHub, usada para compilar y desplegar este portfolio automaticamente en cada push.',
+      es: 'La plataforma de CI/CD integrada en GitHub, usada para compilar y desplegar este portfolio automáticamente en cada push.',
     },
   },
 
@@ -425,7 +425,7 @@ export const skills: SkillItem[] = [
     color: '#D97757',
     description: {
       en: "Anthropic's AI coding assistant, built for agentic pair-programming in the terminal.",
-      es: 'El asistente de IA de Anthropic para programar, pensado para programacion en pareja agentica en la terminal.',
+      es: 'El asistente de IA de Anthropic para programar, pensado para programación en pareja agéntica en la terminal.',
     },
   },
   {
@@ -435,7 +435,7 @@ export const skills: SkillItem[] = [
     color: '#8957E5',
     description: {
       en: 'An AI pair programmer that suggests code completions directly in the editor.',
-      es: 'Un programador en pareja con IA que sugiere completado de codigo directamente en el editor.',
+      es: 'Un programador en pareja con IA que sugiere completado de código directamente en el editor.',
     },
   },
   {
@@ -445,7 +445,7 @@ export const skills: SkillItem[] = [
     color: '#F04E23',
     description: {
       en: 'An AI-powered code review tool that leaves feedback directly on pull requests.',
-      es: 'Una herramienta de revision de codigo con IA que deja comentarios directamente en los pull requests.',
+      es: 'Una herramienta de revisión de código con IA que deja comentarios directamente en los pull requests.',
     },
   },
   {
@@ -465,7 +465,7 @@ export const skills: SkillItem[] = [
     color: '#4285F4',
     description: {
       en: "Google's family of multimodal AI models, available via API and app.",
-      es: 'La familia de modelos de IA multimodal de Google, disponible via API y app.',
+      es: 'La familia de modelos de IA multimodal de Google, disponible vía API y app.',
     },
   },
 
@@ -477,7 +477,7 @@ export const skills: SkillItem[] = [
     color: '#6366F1',
     description: {
       en: 'A branching model that organizes work around features, releases, and hotfixes.',
-      es: 'Un modelo de ramificacion que organiza el trabajo en torno a funcionalidades, releases y hotfixes.',
+      es: 'Un modelo de ramificación que organiza el trabajo en torno a funcionalidades, releases y hotfixes.',
     },
   },
   {
@@ -497,7 +497,7 @@ export const skills: SkillItem[] = [
     color: '#6366F1',
     description: {
       en: 'An architectural pattern that separates concerns into layers for testable, maintainable code.',
-      es: 'Un patron de arquitectura que separa responsabilidades en capas para un codigo testeable y mantenible.',
+      es: 'Un patrón de arquitectura que separa responsabilidades en capas para un código testeable y mantenible.',
     },
   },
   {
@@ -507,7 +507,7 @@ export const skills: SkillItem[] = [
     color: '#6366F1',
     description: {
       en: "The practice of reviewing a peer's code before merging, to catch issues and share knowledge.",
-      es: 'La practica de revisar el codigo de compañeros antes de fusionarlo, para detectar problemas y compartir conocimiento.',
+      es: 'La práctica de revisar el código de compañeros antes de fusionarlo, para detectar problemas y compartir conocimiento.',
     },
   },
   {
@@ -517,7 +517,7 @@ export const skills: SkillItem[] = [
     color: '#6366F1',
     description: {
       en: 'Automated pipelines that build, test, and deploy code continuously.',
-      es: 'Pipelines automatizados que compilan, prueban y despliegan codigo de forma continua.',
+      es: 'Pipelines automatizados que compilan, prueban y despliegan código de forma continua.',
     },
   },
   {
@@ -527,7 +527,7 @@ export const skills: SkillItem[] = [
     color: '#6366F1',
     description: {
       en: 'Writing automated tests for individual units of code — my Kotlin Multiplatform apps carry hundreds of tests built with MockK and Ktor MockEngine.',
-      es: 'Escribir tests automatizados para unidades individuales de codigo — mis apps en Kotlin Multiplatform incluyen cientos de tests construidos con MockK y Ktor MockEngine.',
+      es: 'Escribir tests automatizados para unidades individuales de código — mis apps en Kotlin Multiplatform incluyen cientos de tests construidos con MockK y Ktor MockEngine.',
     },
   },
   {

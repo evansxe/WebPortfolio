@@ -2,8 +2,9 @@ import type { EducationEntry, ExperienceEntry, LanguageEntry } from '../types'
 
 export const experience: ExperienceEntry[] = [
   {
-    company: 'Devan Forge (Independent)',
-    period: '2016 — Present',
+    company: 'Devan Forge',
+    companyNote: { en: 'Independent', es: 'Independiente' },
+    period: { en: '2016 — Present', es: '2016 — Actualidad' },
     color: '#6366F1',
     logoUrl: '/images/devan-forge-logo.webp',
     position: {
@@ -25,7 +26,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: 'Teamwire',
-    period: 'Jul 2020 — May 2026',
+    period: { en: 'Jul 2020 — May 2026', es: 'Jul 2020 — May 2026' },
     color: '#0891B2',
     logoUrl: '/images/teamwire-logo.svg',
     position: {
@@ -41,7 +42,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: 'Diusframi',
-    period: 'Nov 2018 — Jul 2020',
+    period: { en: 'Nov 2018 — Jul 2020', es: 'Nov 2018 — Jul 2020' },
     color: '#DB2777',
     logoUrl: '/images/diusframi-logo.webp',
     position: {
@@ -62,7 +63,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: 'Nubeser Soluciones',
-    period: 'May 2018 — Oct 2018',
+    period: { en: 'May 2018 — Oct 2018', es: 'May 2018 — Oct 2018' },
     color: '#D97706',
     logoUrl: '/images/nubeser-logo.webp',
     logoFilled: true,
@@ -86,7 +87,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: 'TAG Ingenieros',
-    period: 'Dec 2017 — Feb 2018',
+    period: { en: 'Dec 2017 — Feb 2018', es: 'Dic 2017 — Feb 2018' },
     color: '#059669',
     logoUrl: '/images/tag-logo.webp',
     position: {
@@ -102,7 +103,7 @@ export const experience: ExperienceEntry[] = [
   },
   {
     company: 'MedicalEGuides',
-    period: 'May 2016 — Jun 2017',
+    period: { en: 'May 2016 — Jun 2017', es: 'May 2016 — Jun 2017' },
     color: '#7C3AED',
     logoUrl: '/images/meg-logo.webp',
     position: {
@@ -127,7 +128,7 @@ export const experience: ExperienceEntry[] = [
 export const education: EducationEntry[] = [
   {
     institution: 'BIG School',
-    period: 'Mar 2026 — Aug 2026',
+    period: { en: 'Mar 2026 — Aug 2026', es: 'Mar 2026 — Ago 2026' },
     degree: {
       en: "Master's Degree — Development with Artificial Intelligence",
       es: 'Máster — Desarrollo con Inteligencia Artificial',
@@ -135,7 +136,7 @@ export const education: EducationEntry[] = [
   },
   {
     institution: 'IES Dr. Lluís Simarro, Xàtiva (España)',
-    period: '2014 — 2016',
+    period: { en: '2014 — 2016', es: '2014 — 2016' },
     degree: {
       en: 'Higher Technician — Multi-Platform Application Development',
       es: 'Técnico Superior — Desarrollo de Aplicaciones Multiplataforma',

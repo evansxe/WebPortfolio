@@ -12,7 +12,6 @@ import {
   SiGooglegemini,
   SiHtml5,
   SiIos,
-  SiJson,
   SiKotlin,
   SiKtor,
   SiMaterialdesign,
@@ -118,16 +117,6 @@ export const skills: SkillItem[] = [
     description: {
       en: 'The stylesheet language used to control layout, color, and typography on the web.',
       es: 'El lenguaje de hojas de estilo usado para controlar el diseño, color y tipografía en la web.',
-    },
-  },
-  {
-    name: 'JSON',
-    category: 'languages',
-    icon: SiJson,
-    color: '#71717A',
-    description: {
-      en: 'A lightweight, human-readable data format widely used for APIs and configuration.',
-      es: 'Un formato de datos ligero y legible, muy usado en APIs y configuraciones.',
     },
   },
 

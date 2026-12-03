@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
+import { CV_EXCLUDED_PROJECT_SLUGS, CV_EXCLUDED_SKILL_NAMES, CV_EXPERIENCE_ORDER, cvRole, cvSummary } from '../data/cv'
 import { education, experience, languages } from '../data/experience'
 import { profile } from '../data/profile'
 import { projects } from '../data/projects'
@@ -42,6 +43,11 @@ export default function Cv() {
       project.storeLinks.some((link) => link.store === 'android'),
   ).length
 
+  const cvExperience = CV_EXPERIENCE_ORDER.map((override) => {
+    const entry = experience.find((item) => item.company === override.company)
+    return entry && { entry, override }
+  }).filter((item): item is { entry: (typeof experience)[number]; override: (typeof CV_EXPERIENCE_ORDER)[number] } => Boolean(item))
+
   useEffect(() => {
     const timer = setTimeout(() => window.print(), 400)
     return () => clearTimeout(timer)
@@ -75,7 +81,7 @@ export default function Cv() {
                 {profile.firstName} {profile.lastName}
               </h1>
               <p className="mt-1 text-xs font-semibold uppercase tracking-[0.22em] text-accent print:mt-[4px] print:text-[11px]">
-                {pickLocalized(profile.title, lang)}
+                {pickLocalized(cvRole, lang)}
               </p>
             </div>
           </div>
@@ -126,7 +132,7 @@ export default function Cv() {
         <section className="mt-6 print:mt-2">
           <SectionHeading>{t('cv.summary')}</SectionHeading>
           <p className="mt-2 text-justify text-sm leading-snug text-slate-800 print:mt-0 print:text-[10.5px] print:leading-[1.42]">
-            {pickLocalized(profile.extendedBio, lang)}
+            {pickLocalized(cvSummary, lang)}
           </p>
         </section>
 
@@ -134,7 +140,9 @@ export default function Cv() {
           <SectionHeading>{t('skills.heading')}</SectionHeading>
           <div className="mt-2 flex flex-col gap-1 print:mt-0">
             {SKILL_CATEGORIES.map(({ key, labelKey }) => {
-              const items = skills.filter((skill) => skill.category === key)
+              const items = skills.filter(
+                (skill) => skill.category === key && !CV_EXCLUDED_SKILL_NAMES.includes(skill.name),
+              )
               if (items.length === 0) return null
 
               return (
@@ -150,29 +158,36 @@ export default function Cv() {
         <section className="mt-6 print:mt-2">
           <SectionHeading>{t('experience.heading')}</SectionHeading>
           <div className="mt-2 flex flex-col gap-3 print:mt-0 print:gap-[6px]">
-            {experience.map((entry) => (
-              <div
-                key={entry.company}
-                className="break-inside-avoid border-l-2 border-indigo-50 pl-3 print:pl-[10px]"
-              >
-                <div className="flex flex-wrap items-baseline justify-between gap-x-3">
-                  <h3 className="text-sm font-bold text-slate-900 print:text-[11.5px]">
-                    {pickLocalized(entry.position, lang)}{' '}
-                    <span className="font-normal text-slate-500">— {entry.company}</span>
-                  </h3>
-                  <span className="text-[10px] font-medium uppercase tracking-wide text-slate-500 print:text-[9px]">
-                    {entry.period}
-                  </span>
-                </div>
-                <p className="mt-0.5 text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.45]">
-                  {pickLocalized(entry.description, lang)}
-                </p>
-                <p className="mt-0.5 text-xs italic text-accent print:text-[9px]">{entry.tech.join(' · ')}</p>
-                {entry.projects && entry.projects.some((project) => project.slug) && (
-                  <ul className="mt-1 flex flex-col gap-0.5 pl-4 text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.45]">
-                    {entry.projects
-                      .filter((project) => project.slug)
-                      .map((entryProject) => {
+            {cvExperience.map(({ entry, override }) => {
+              const position = override.positionOverride ?? entry.position
+              const description = override.summaryOverride ?? entry.description
+              const visibleProjects = (entry.projects ?? []).filter(
+                (project) => project.slug && !CV_EXCLUDED_PROJECT_SLUGS.includes(project.slug),
+              )
+              return (
+                <div
+                  key={entry.company}
+                  className="break-inside-avoid border-l-2 border-indigo-50 pl-3 print:pl-[10px]"
+                >
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-3">
+                    <h3 className="text-sm font-bold text-slate-900 print:text-[11.5px]">
+                      {pickLocalized(position, lang)}{' '}
+                      <span className="font-normal text-slate-500">
+                        — {entry.company}
+                        {entry.companyNote && ` (${pickLocalized(entry.companyNote, lang)})`}
+                      </span>
+                    </h3>
+                    <span className="text-[10px] font-medium uppercase tracking-wide text-slate-500 print:text-[9px]">
+                      {pickLocalized(entry.period, lang)}
+                    </span>
+                  </div>
+                  <p className="mt-0.5 text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.45]">
+                    {pickLocalized(description, lang)}
+                  </p>
+                  <p className="mt-0.5 text-xs italic text-accent print:text-[9px]">{entry.tech.join(' · ')}</p>
+                  {visibleProjects.length > 0 && (
+                    <ul className="mt-1 flex flex-col gap-0.5 pl-4 text-sm leading-snug text-slate-800 print:text-[10px] print:leading-[1.45]">
+                      {visibleProjects.map((entryProject) => {
                         const project = projects.find((p) => p.slug === entryProject.slug)
                         const achievement = project?.achievements[0]
                         if (!achievement) return null
@@ -183,10 +198,11 @@ export default function Cv() {
                           </li>
                         )
                       })}
-                  </ul>
-                )}
-              </div>
-            ))}
+                    </ul>
+                  )}
+                </div>
+              )
+            })}
           </div>
         </section>
 
@@ -201,7 +217,9 @@ export default function Cv() {
                 <p className="text-slate-900">
                   <span className="font-bold">{pickLocalized(entry.degree, lang)}</span> — {entry.institution}
                 </p>
-                <span className="text-xs font-medium text-slate-500 print:text-[9px]">{entry.period}</span>
+                <span className="text-xs font-medium text-slate-500 print:text-[9px]">
+                  {pickLocalized(entry.period, lang)}
+                </span>
               </div>
             ))}
             <p className="mt-1 text-sm text-slate-800 print:text-[10.5px]">

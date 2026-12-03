@@ -49,10 +49,11 @@ export default function TimelineItem({ entry, isLast = false }: TimelineItemProp
       )}
 
       <p className="pt-1 text-xs font-semibold uppercase tracking-wide text-accent dark:text-accent-light">
-        {entry.period}
+        {pickLocalized(entry.period, i18n.language)}
       </p>
       <h3 className="mt-1 text-lg font-semibold">
         {pickLocalized(entry.position, i18n.language)} · {entry.company}
+        {entry.companyNote && ` (${pickLocalized(entry.companyNote, i18n.language)})`}
       </h3>
       <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
         {pickLocalized(entry.description, i18n.language)}

@@ -57,7 +57,9 @@ export interface ExperienceProject {
 
 export interface ExperienceEntry {
   company: string
-  period: string
+  /** Set for non-employer entries, e.g. { en: 'Independent', es: 'Independiente' }. */
+  companyNote?: LocalizedText
+  period: LocalizedText
   color: string
   logoUrl?: string
   /** Set when the logo image already fills its own background (no padding/white tile needed). */
@@ -70,7 +72,7 @@ export interface ExperienceEntry {
 
 export interface EducationEntry {
   institution: string
-  period: string
+  period: LocalizedText
   degree: LocalizedText
 }
 

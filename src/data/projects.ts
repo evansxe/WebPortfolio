@@ -27,11 +27,11 @@ export const projects: Project[] = [
       },
       {
         en: 'Built an offline-first sync engine from scratch: a local SQLDelight cache with a change queue, idempotent writes, tombstoned deletes, and last-write-wins conflict resolution against a Django REST Framework API on Railway.',
-        es: 'Construyó un motor de sincronización offline-first desde cero: una caché local con SQLDelight y una cola de cambios, escrituras idempotentes, borrados con tombstone y resolución de conflictos last-write-wins contra una API en Django REST Framework desplegada en Railway.',
+        es: 'Construí un motor de sincronización offline-first desde cero: una caché local con SQLDelight y una cola de cambios, escrituras idempotentes, borrados con tombstone y resolución de conflictos last-write-wins contra una API en Django REST Framework desplegada en Railway.',
       },
       {
         en: 'Designed and shipped a freemium Pro tier on RevenueCat, end to end: client paywalls with a 7-day free trial, and a webhook-driven entitlement engine on the backend that applies purchase/renewal/refund events per user, correctly handling out-of-order delivery and a grace period for late renewals so a match day never hits a paywall. Pro unlocks staff invites with per-role permissions, multi-squad support, rival head-to-head records, fines and payments, and PDF/image exports, without locking any data for users who stay on the free plan.',
-        es: 'Diseñó y lanzó un nivel Pro freemium sobre RevenueCat, de principio a fin: paywalls en el cliente con una prueba gratuita de 7 días, y un motor de entitlements en el backend dirigido por webhooks que aplica eventos de compra/renovación/reembolso por usuario, gestionando correctamente entregas desordenadas y un periodo de gracia para renovaciones tardías para que un día de partido nunca choque con un paywall. Pro desbloquea invitaciones al cuerpo técnico con permisos por rol, gestión de varios equipos, historial frente a cada rival, multas y pagos, y exportación a PDF/imagen, sin bloquear datos a quienes se quedan en el plan gratuito.',
+        es: 'Diseñé y lancé un nivel Pro freemium sobre RevenueCat, de principio a fin: paywalls en el cliente con una prueba gratuita de 7 días, y un motor de entitlements en el backend dirigido por webhooks que aplica eventos de compra/renovación/reembolso por usuario, gestionando correctamente entregas desordenadas y un periodo de gracia para renovaciones tardías para que un día de partido nunca choque con un paywall. Pro desbloquea invitaciones al cuerpo técnico con permisos por rol, gestión de varios equipos, historial frente a cada rival, multas y pagos, y exportación a PDF/imagen, sin bloquear datos a quienes se quedan en el plan gratuito.',
       },
     ],
     screenshots: [
@@ -65,7 +65,7 @@ export const projects: Project[] = [
       },
       {
         en: 'Built a no-account cross-device backup: zips the local database, uploads it to Firebase Storage under an anonymous auth session, and restores it on another device with a 6-digit transfer code.',
-        es: 'Construyó una copia de seguridad entre dispositivos sin necesidad de cuenta: comprime la base de datos local, la sube a Firebase Storage bajo una sesión anónima, y la restaura en otro dispositivo con un código de 6 dígitos.',
+        es: 'Construí una copia de seguridad entre dispositivos sin necesidad de cuenta: comprime la base de datos local, la sube a Firebase Storage bajo una sesión anónima, y la restaura en otro dispositivo con un código de 6 dígitos.',
       },
       {
         en: 'Published on Google Play at a 4.7-star rating, after an earlier native iOS (Swift/UIKit) prototype explored the same idea.',
@@ -97,7 +97,7 @@ export const projects: Project[] = [
     achievements: [
       {
         en: 'Shipped both halves to production and onto both app stores: a Kotlin Multiplatform app on the App Store and Play Store, and its own Django REST Framework backend deployed on Railway.',
-        es: 'Publicó ambas mitades en producción y en las dos tiendas de apps: una app en Kotlin Multiplatform en App Store y Play Store, y su propio backend en Django REST Framework desplegado en Railway.',
+        es: 'Publiqué ambas mitades en producción y en las dos tiendas de apps: una app en Kotlin Multiplatform en App Store y Play Store, y su propio backend en Django REST Framework desplegado en Railway.',
       },
       {
         en: 'One shared Compose Multiplatform UI and MVVM business-logic layer driving both the Android and iOS apps — including Apple and Google Sign-In — validated by roughly 390 unit tests (MockK, Ktor MockEngine) covering every repository and ViewModel.',
@@ -139,7 +139,7 @@ export const projects: Project[] = [
       },
       {
         en: 'Built a complete custom Material 3 design system from scratch — shape scale, full typography with a Google Fonts identity, and an original hand-drawn brand mark and adaptive icon — with no third-party artwork.',
-        es: 'Construyó un sistema de diseño Material 3 propio desde cero — escala de formas, tipografía completa con identidad de Google Fonts, y una marca e icono adaptativo originales — sin usar arte de terceros.',
+        es: 'Construí un sistema de diseño Material 3 propio desde cero — escala de formas, tipografía completa con identidad de Google Fonts, y una marca e icono adaptativo originales — sin usar arte de terceros.',
       },
       {
         en: 'Clean Architecture with MVVM, Hilt dependency injection, and Kotlin Flow-driven reactive state across the list, search, and detail screens.',

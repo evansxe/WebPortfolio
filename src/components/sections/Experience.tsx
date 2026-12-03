@@ -33,7 +33,7 @@ export default function Experience() {
                 <div key={entry.institution} className="text-sm">
                   <p className="font-medium">{pickLocalized(entry.degree, i18n.language)}</p>
                   <p className="text-slate-500 dark:text-slate-500">
-                    {entry.institution} · {entry.period}
+                    {entry.institution} · {pickLocalized(entry.period, i18n.language)}
                   </p>
                 </div>
               ))}
